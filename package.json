@@ -18,7 +18,7 @@
     "autosuggest-highlight": "^3.1.1",
     "date-fns": "^2.9.0",
     "dayjs": "^1.8.20",
-    "express": "^4.17.1",
+    "express": "^4.22.3",
     "font-awesome": "^4.7.0",
     "luxon": "^1.22.0",
     "moment": "^2.24.0",
